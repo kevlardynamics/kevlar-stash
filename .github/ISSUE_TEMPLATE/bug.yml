@@ -1,0 +1,14 @@
+name: Bug
+description: Quelque chose ne marche pas / Something does not work
+labels: [bug]
+body:
+  - type: input
+    attributes: {label: Version du jeu et de kevlar-stash, placeholder: "1.0.2.1 / 0.1.0"}
+    validations: {required: true}
+  - type: textarea
+    attributes: {label: Ce que vous avez fait et ce qui s'est passé}
+    validations: {required: true}
+  - type: textarea
+    attributes: {label: "Lignes [KEVLAR] de vise.log", description: "Relisez-les : enlevez votre nom d'utilisateur Windows.", render: text}
+  - type: input
+    attributes: {label: Autres plugins installés}

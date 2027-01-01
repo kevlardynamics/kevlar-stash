@@ -1,0 +1,19 @@
+KEVLAR inventory pictures. Rendered by KEVLAR from free 3D models. Only gun-* shows things of the game.
+
+"Sint 3D" arsenal, https://github.com/inhabitants/sint-3d, CC BY 4.0 (https://creativecommons.org/licenses/by/4.0/); AI-made models, rendered here:
+  ammo c4 cannon carbine compact double drum flashbang folding frag gl hunting knife lever machine-pistol mg p1911 pistol revolver rocket sawed semi smg sniper snub tube uzi vest western wood-rifle
+m4: "M4A1" by TORI106, https://sketchfab.com/3d-models/m4a1-33107f38b23c45cc8103768c0e961cdf, CC BY 4.0; rendered here
+ak: "AKM" by LonesomeDucky (OpenGameArt), CC0
+pump: Mossberg 500 by Rajil Jose Macatangay (3D Model Haven), CC0
+binoculars: Derek Wight (Poly Haven), CC0
+torch cigarettes cigar joint injector zombix: made for KEVLAR
+Everything else (clothes, bags, tools, pills, cash, rings, food and drinks): pictures of Mint's free 3D models, https://mint.gg/free-3d-models, CC0; cut out and dyed in other colours here
+emblem dynamics: made for KEVLAR
+gun-*: cut out of screenshots of the game, taken by djan9o. The guns shown are the work of Rockstar Games; these pictures are not under the GPL. part-*: made for KEVLAR
+food-chips-*: "Package Low" by Bowen154, https://sketchfab.com/3d-models/package-low-fb44add4533149ab9dc559ec34d1b96c, CC BY 4.0; recoloured and rendered here
+food-bar-*: "Chocolate Bar" by ChameNoir, https://sketchfab.com/3d-models/chocolate-bar-f54d19d2226540c2a83e7591eb1631be, CC BY 4.0; recoloured and rendered here
+food-beer, -red, -orange, -yellow: "Free Glass Beer/Soda Bottle with Cap and Label" by metabrains.ai, https://sketchfab.com/3d-models/free-glass-beersoda-bottle-with-cap-and-label-bf5f7aa92ac5419eb867fa3ba841cd54, CC BY 4.0; other label, rendered here
+food-can-*, food-energy-*, food-sixpack*, food-beer-blue, -green, -white: bottle and can by thegiwi (CGTrader), CC0 by its author; labels made for KEVLAR
+food-apple, food-donut, food-bun, food-meat: Quixel Megascans (Fab Standard License), rendered here. These four pictures are not under the GPL: they are for use inside KEVLAR Stash only
+food-burger: photograph by Jonathan Borba, https://www.pexels.com/photo/19247585/, Pexels licence; cut out here
+food-milkshake: photograph by Eden FC, https://www.pexels.com/photo/29653664/, Pexels licence; cut out here
