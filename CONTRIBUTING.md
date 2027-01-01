@@ -1,8 +1,8 @@
-# Participer
+# Contributing
 
-- **Un bug** : ouvrez une *issue* avec la version du jeu, ce que vous avez fait, ce qui s'est passé, et les lignes `[KEVLAR]` de `vise.log`.
-  Relisez le journal avant de l'envoyer : il peut contenir le nom de votre session Windows.
-- **Du code** : `sh build.sh` doit passer. Une nouvelle commande du jeu s'ajoute à la liste de `tests/commands.py`, avec ce qu'elle change.
-- **Dites ce qui a été vérifié** : compilé, testé dans le faux jeu, ou vu dans le vrai jeu. Ce sont trois choses différentes.
-- **Jamais dans le dépôt** : fichiers ou sons du jeu, sauvegardes, code sans licence claire.
-- Les contributions sont sous GPL-3.0-or-later.
+- **A bug**: open an *issue* with the version of the game, what you did, what happened, and the `[KEVLAR]` lines of `vise.log`.
+  Read the log before you send it: it can contain the name of your Windows account.
+- **Code**: `sh build.sh` must pass. A new command of the game goes onto the list in `tests/commands.py`, with what it changes.
+- **Say what was checked**: compiled, tested in the stand-in for the game, or seen in the real game. These are three different things.
+- **Never in the repository**: files or sounds of the game, saves, code without a clear licence.
+- Contributions are under GPL-3.0-or-later.

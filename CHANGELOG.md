@@ -1,6 +1,6 @@
 # Changelog
 
-## 0.1.0 (to be released)
+## 0.1.0
 
 First public version, for GTA VI 1.0.2.1.
 
